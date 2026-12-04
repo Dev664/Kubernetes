@@ -4,5 +4,5 @@ metadata:
  name: app1
 spec:
  containers:
-  - name: mycontainer
+  - name: mycontainer1
     image: nginx
