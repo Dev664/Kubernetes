@@ -64,7 +64,7 @@ For this training lab, create a dedicated IAM user named `terraform-user` (or an
 6. Select the use case appropriate for your lab and create the access key.
 7. Copy the generated values into your local credential manager.
 
-Use generic placeholders in notes and examples; never put real credential values in a shared README.
+Use generic placeholders in notes and examples;
 
 Example values (illustrative only):
 
