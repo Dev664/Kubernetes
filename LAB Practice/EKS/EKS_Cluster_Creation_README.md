@@ -1,6 +1,5 @@
-# Amazon EKS Lab — Create a Cluster from an EC2 Client VM
+# Amazon EKS Lab — EKS Cluster creation
 
-**Audience:** DevOps beginners / intermediate engineers  
 **AWS Region:** `us-east-1` (N. Virginia)  
 **Cluster:** `demo-eks-cluster`  
 **Client:** Existing Amazon Linux 2023 EC2 instance  
