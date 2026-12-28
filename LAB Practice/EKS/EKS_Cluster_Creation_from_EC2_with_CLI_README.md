@@ -314,6 +314,10 @@ kubectl delete -f nginx-app.yaml
 Delete the EKS cluster and managed node group:
 
 ```bash
+export AWS_REGION=us-east-1
+```
+
+```bash
 eksctl delete cluster \
   --name demo-eks-cluster \
   --region "$AWS_REGION"
