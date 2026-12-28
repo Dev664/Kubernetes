@@ -1,4 +1,4 @@
-# Amazon EKS Lab: Create a Cluster from an EC2 Client VM
+# Amazon EKS Lab: EKS cluster 
 
 **Level:** Beginner / Intermediate  
 **Region:** `us-east-1` (N. Virginia)  
