@@ -58,7 +58,7 @@ For this training lab, create a dedicated IAM user named `terraform-user` (or an
 
 1. Sign in to the AWS Management Console.
 2. Open **IAM → Users → Create user**.
-3. Enter the username: `terraform-user`.
+3. Enter the username: `db14-user`.
 4. For a disposable training account, attach `AdministratorAccess` if required by the exercise. In a production environment, use a least-privilege IAM policy.
 5. Open the user and go to **Security credentials → Access keys → Create access key**.
 6. Select the use case appropriate for your lab and create the access key.
