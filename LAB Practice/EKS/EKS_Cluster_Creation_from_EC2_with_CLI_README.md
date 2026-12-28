@@ -1,6 +1,5 @@
 # Amazon EKS Lab: EKS cluster 
-
-**Level:** Beginner / Intermediate  
+ 
 **Region:** `us-east-1` (N. Virginia)  
 **Client VM:** Existing Amazon Linux 2023 EC2 instance  
 **EKS cluster:** `demo-eks-cluster`  
