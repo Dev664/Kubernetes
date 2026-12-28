@@ -196,7 +196,7 @@ eksctl create cluster \
   --region "$AWS_REGION" \
   --vpc-public-subnets="$SUBNET_A","$SUBNET_B" \
   --nodegroup-name demo-workers \
-  --node-type t3.medium \
+  --node-type t2.micro\
   --nodes 1 \
   --nodes-min 1 \
   --nodes-max 1 \
